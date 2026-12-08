@@ -1,7 +1,6 @@
 # InterviewArena – Interactive Mock Interview Simulator
 
-**Student:** Preethi U D (USN: `1TE25CS209`, Roll No: `28`)  
-**Project Type:** Skill Lab Project
+
 
 ## Project Documentation
 - [Project Description](docs/PROJECT_DESCRIPTION.md) — Problem statement, objectives, features, and tech stack
