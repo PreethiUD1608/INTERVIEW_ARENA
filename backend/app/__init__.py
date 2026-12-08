@@ -1,0 +1,1 @@
+"""InterviewArena FastAPI backend package."""
